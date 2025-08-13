@@ -1,0 +1,51 @@
+hi everyone i just created python based port scanner capable of identifying open ports on a target system using socket programming.
+here socket is use for find and work on ip or online address
+here first you have to learn about port numbers and what is the meaningm of port like
+21 is ftp
+22 is ssh 
+23 is telnet
+etc.....
+now here we have to input target ip
+so first you have to find or search for target ip like
+now we will find ip of any website
+after ping we have to write like this...
+like here i use surat peoples bank so the ip 34.100.185.8
+now we will write 34.100.185.8 in op/
+Port 21 is OPEN
+[-] Port 22 is closed
+[-] Port 23 is closed
+[-] Port 25 is closed
+[-] Port 53 is closed
+[+] Port 80 is OPEN
+[-] Port 110 is closed
+[+] Port 443 is OPEN
+[-] Port 8080 is closed				
+
+
+
+so here we can see that 22 is closed means ssh is closed
+23 is closed means telnet is also closed.
+now we have to learn all the port name to understanf this.
+
+so this wass my first ND basic security prog...
+
+
+
+
+
+
+
+thank you....
+
+
+
+
+
+
+
+
+
+
+
+
+
